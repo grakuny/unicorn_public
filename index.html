@@ -1,14 +1,55 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unicorn Wonderland</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>Unicorn Wonderland</h1>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Welcome to a World of Magic!</h2>
+            <p>Discover the enchanting world of unicorns and create your own unicorn name.</p>
+        </section>
+
+        <section id="name-generator">
+            <h3>Unicorn Name Generator</h3>
+            <button id="generator-btn">Generate Name</button>
+            <p id="unicorn-name"></p>
+        </section>
+
+        <section id="gallery">
+            <h3>Unicorn Gallery</h3>
+            <div class="gallery-grid">
+                <div class="unicorn-card">
+                    <img src="https://via.placeholder.com/150" alt="A beautiful unicorn">
+                    <h4>Stardust</h4>
+                    <p>A majestic unicorn with a shimmering mane.</p>
+                </div>
+                <div class="unicorn-card">
+                    <img src="https://via.placeholder.com/150" alt="A playful unicorn">
+                    <h4>Moonbeam</h4>
+                    <p>A playful unicorn that loves to frolic in the moonlight.</p>
+                </div>
+                <div class="unicorn-card">
+                    <img src="https://via.placeholder.com/150" alt="A wise unicorn">
+                    <h4>Galaxy</h4>
+                    <p>A wise and ancient unicorn with the galaxy in its eyes.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Unicorn Wonderland</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
